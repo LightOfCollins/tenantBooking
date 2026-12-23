@@ -1,7 +1,7 @@
-import express from "express";
-const router = express.Router();
+import { Router } from "express";
+import controller from "../controllers/auth.controller.ts";
+const router = Router();
 
-router.post("/register");
-
+router.post("/register", controller.register);
 
 export default router;
